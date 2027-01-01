@@ -2,7 +2,7 @@
 
 Các cồn mới ở hạ lưu sông Mekong (Việt Nam) xuất hiện từ khi nào, có liên quan gì đến phù sa, và những nhánh sông khác có hiện tượng này không?
 
-**Trạng thái:** mã Google Earth Engine (GEE) đã sẵn sàng để chạy. Chưa có kết quả.
+**Trạng thái (01/01/2027):** đã có [kết quả sơ bộ cho bốn cồn ban đầu](results/ket_qua_4_con.md). Phần rà soát các nhánh sông khác và độ đục nước mặt đang chờ chạy trên GEE.
 
 ## Bốn cồn ban đầu
 
@@ -43,6 +43,7 @@ Các ngưỡng trên do nhóm phân tích chọn và cần thử độ nhạy tr
 ## Giới hạn
 
 - Landsat và Sentinel-2 luôn bay qua vào buổi sáng, nên không lấy mẫu đều mọi mức triều.
+- Tán cây nhô khỏi mặt nước cũng bị tính là "lộ", kể cả khi nền bên dưới đang ngập (xem cồn 2).
 - Bùn ướt dễ bị nhận nhầm là nước, nên năm bắt đầu lộ có thể bị ước muộn.
 - C3 chỉ rộng trung bình khoảng 44 m (1–2 điểm ảnh Landsat); mốc tuổi của nó kém chắc nhất.
 - Độ đục từ ảnh là chỉ số tương đối của lớp nước mặt, không phải nồng độ phù sa (mg/L).
@@ -54,5 +55,6 @@ Các ngưỡng trên do nhóm phân tích chọn và cần thử độ nhạy tr
 gee/          mã Google Earth Engine
 data/input/   ranh giới 4 cồn ban đầu
 data/gee/     kết quả xuất từ GEE
+analysis/     mã phân tích Python
 results/      bảng, bản đồ, báo cáo
 ```
