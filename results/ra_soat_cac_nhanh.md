@@ -1,0 +1,85 @@
+# Cồn mới ở các nhánh sông khác
+
+Cập nhật 01/01/2027. Nguồn: 2.901 cảnh Landsat, 1988–2026, gộp thành 8 giai đoạn.
+
+## Kết luận
+
+- **Có, hiện tượng này xảy ra ở nhiều nhánh**, từ cửa Tiểu – cửa Đại đến sông Hậu, và đã diễn ra từ cuối thập niên 1980.
+- **Cồn mới lớn nhất nằm ở bờ hữu cửa Cung Hầu (M1)**: từ vài ha lên 461 ha, đã có cây.
+- **Cồn 1 không mọc lên tại chỗ.** Bãi này xuất hiện mờ ở phía đông bắc từ cuối thập niên 1990 rồi tâm bãi dịch khoảng 2,7 km về phía tây nam.
+- **Hai bãi mới đang nhú ngoài khơi** (N1, N2), chỉ lộ khi triều thấp.
+- **Nước quanh các cồn không đục lên** từ 1987 đến nay. Cùng với việc phù sa từ thượng nguồn giảm, điều này nghiêng về khả năng bùn cát được phân bố lại hơn là có thêm phù sa. Đây vẫn là suy luận.
+
+![Vị trí các cồn mới](figures/ban_do_con_moi.png)
+
+## Danh sách
+
+Diện tích tính ở nơi lộ từ 50% số ảnh, trừ các dòng ghi "triều thấp" (lộ từ 20% số ảnh).
+
+| Mã | Nhánh | Tâm (°B, °Đ) | Bắt đầu lộ | Ổn định hoặc có cây | Nay (ha) | Trạng thái |
+|---|---|---|---|---|---|---|
+| M1 | Cung Hầu, bờ hữu | 9,795; 106,535 | trước 1993 | 1998–2002 | 461 | Cồn tách rời, có cây |
+| M3 | Mũi Tân Phú Đông | 10,214; 106,790 | trước 1993 | 1993–1997 | 213 (lớn nhất 284) | Đã nhập bờ khoảng 2008–2017 |
+| M2 | Giữa cửa Đại | 10,231; 106,674 | 1993–1997 | 1998–2002 | 147 | Cồn tách rời, nhiều ao |
+| M4 | Giữa Cổ Chiên và Cung Hầu | 9,960; 106,385 | trước 1993 | 1993–1997 | 52 | Cồn tách rời, khe hẹp |
+| M5 | Sông Hậu (cặp cồn) | 9,742; 106,077 | trước 1993 | 1993–1997 | 31 | Cồn tách rời, nhiều ao |
+| M6 | Sông Hậu, phía trên | 9,856; 105,989 | trước 1993 | 1993–1997 | 19 | Cồn tách rời, khe rất hẹp |
+| C1 | Ngoài cửa Cung Hầu | 9,705; 106,612 | 1998–2002 | lõi khoảng 5 ha | 39; triều thấp 265 | Bãi trống, đang di động |
+| C2 | Cung Hầu | 9,873; 106,471 | 2008–2012 | có cây trồng từ cuối 2024 | 4; triều thấp 20 | Bãi triều |
+| N2 | Ngoài khơi Thạnh Phú | 9,879; 106,727 | 2018–2022 | chưa | triều thấp 33 | Bãi mới nhú |
+| N1 | Ngoài khơi Ba Lai – Bình Đại | 10,078; 106,807 | 2023–2026 | chưa | triều thấp 22 | Bãi mới nhú |
+
+"Trước 1993" nghĩa là đã có bãi thấp trong các ảnh đầu tiên, nên không biết bãi có từ bao giờ. M3 đến M6 là các cồn lớn lên từ bãi có sẵn đó. Mốc của C2 ở đây tính theo giai đoạn 5 năm; từng ảnh riêng lẻ cho thấy vệt lộ từ khoảng 2006.
+
+Cồn 3 và 4 (sông Hàm Luông) không đạt ngưỡng 20% số ảnh nên không có trong bảng.
+
+Lớp bản đồ để mở trong QGIS: [con_moi.geojson](con_moi.geojson). Bảng đầy đủ: `tables/con_moi_theo_giai_doan.csv`.
+
+## Các bãi hình thành thế nào
+
+![Quá trình hình thành](figures/qua_trinh_hinh_thanh.png)
+
+Ba cồn ở vùng cửa cho thấy cùng một trình tự: vệt nhỏ lộ khi triều thấp, lớn thành bãi hình cung, rồi có cây. M3 đi đến bước cuối là nhập vào bờ. Cồn 1 đang ở bước bãi hình cung, còn N1 và N2 mới ở bước đầu. Không có gì bảo đảm chúng sẽ đi hết trình tự này: một số bãi đã biến mất, ví dụ hai bãi khoảng 25–34 ha gần M1 (9,821; 106,539 và 9,832; 106,557) còn lại 1–2 ha.
+
+### Cồn 1 di chuyển
+
+| Giai đoạn | Lộ khi triều thấp (ha) | Tâm bãi (°B, °Đ) |
+|---|---|---|
+| 1998–2002 | 7 | 9,720; 106,626 |
+| 2003–2007 | 22 | 9,719; 106,621 |
+| 2008–2012 | 81 | 9,715; 106,618 |
+| 2013–2017 | 102 | 9,713; 106,613 |
+| 2018–2022 | 124 | 9,713; 106,607 |
+| 2023–2026 | 265 | 9,705; 106,606 |
+
+Vì vậy mốc "2014" và "2019" trong [kết quả bốn cồn](ket_qua_4_con.md) là lúc bãi đi vào ranh giới đã vẽ, không phải lúc bãi ra đời.
+
+### Cồn 3 dịch về phía tây
+
+Từ 12/2020 đến 3/2026, tâm bãi cồn 3 dịch khoảng 360 m về phía tây. Ngày 3/3/2026 bãi vẫn rộng khoảng 7 ha nhưng gần như nằm ngoài ranh giới đã vẽ. Kết quả dựa trên năm ngày nước thấp; ảnh 25/12/2026 cho vị trí khác một chút và có thể còn sót mây.
+
+## Độ đục nước mặt
+
+Thay đổi phản xạ kênh đỏ của nước trong vòng 5 km, 1987–2026, đã chỉnh khác biệt giữa các vệ tinh và chu kỳ triều:
+
+| Vùng | Số ảnh | Thay đổi mỗi thập kỷ | Khoảng tin cậy 95% |
+|---|---|---|---|
+| Cồn 1 | 684 | −2,1% | −5,2% đến +1,2% |
+| Cồn 2 | 271 | −5,5% | −8,3% đến −2,5% |
+| Cồn 3 và 4 | 255 | −3,1% | −6,5% đến +0,4% |
+
+Chỉ vùng cồn 2 giảm rõ. Hai vùng còn lại chưa phân biệt được với không đổi. Ở nước rất đục, kênh đỏ kém nhạy, nên mức giảm thật của phù sa có thể lớn hơn con số này.
+
+## Cách rà soát
+
+1. Hai lượt rà soát độc lập trên cùng ảnh tần suất lộ, không xem kết quả của nhau. Cả hai cùng tìm ra M1, M2, M3, M5, M6, C1, C2, N1 và N2. M4 do một lượt tìm ra, sau đó được đo lại.
+2. Trừ nhiễu nền. Từ 2013, Landsat 8–9 báo "lộ" giả trên mặt nước trống: khoảng 5% gần bờ, trên 20% ở xa bờ. Ứng viên 10.184 ha ngoài khơi trong file GEE là lỗi kiểu này.
+3. Đã loại: đê cảng Duyên Hải (9,564; 106,543), bãi bồi trong lòng sông Ba Lai cũ sau khi có cống, ao nuôi, bờ bồi ra từ đất liền.
+
+## Giới hạn
+
+- Mốc thời gian chỉ chính xác đến giai đoạn 5 năm.
+- N1 và N2 mới xuất hiện trong giai đoạn nhiễu nền cao nhất, cần kiểm chứng bằng ảnh phân giải cao hoặc thực địa.
+- Ảnh không cho biết cao độ bãi, loại bùn cát hay nguồn gốc của nó. Muốn kết luận về phù sa cần đo địa hình đáy nhiều năm và lấy mẫu trầm tích.
+- Tên M1–M6, N1, N2 là mã tạm. Cần đối chiếu tên địa phương.
+- Ảnh tần suất lộ `vmd_tan_suat_lo.tif` (khoảng 190 MB) vượt giới hạn tệp của GitHub. Chạy `gee/01_tan_suat_lo.js` để tạo lại.

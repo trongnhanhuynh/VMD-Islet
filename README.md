@@ -2,7 +2,13 @@
 
 Các cồn mới ở hạ lưu sông Mekong (Việt Nam) xuất hiện từ khi nào, có liên quan gì đến phù sa, và những nhánh sông khác có hiện tượng này không?
 
-**Trạng thái (01/01/2027):** đã có [kết quả sơ bộ cho bốn cồn ban đầu](results/ket_qua_4_con.md). Phần rà soát các nhánh sông khác và độ đục nước mặt đang chờ chạy trên GEE.
+**Trạng thái (01/01/2027):** đã có kết quả sơ bộ.
+
+- [Bốn cồn ban đầu](results/ket_qua_4_con.md): có từ khi nào, hiện trạng
+- [Các nhánh sông khác](results/ra_soat_cac_nhanh.md): danh sách cồn mới, bản đồ, độ đục
+- [Tài liệu về phù sa và công trình](results/tai_lieu_phu_sa.md)
+
+![Vị trí các cồn mới](results/figures/ban_do_con_moi.png)
 
 ## Bốn cồn ban đầu
 
