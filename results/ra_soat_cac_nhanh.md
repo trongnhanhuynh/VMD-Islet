@@ -18,12 +18,12 @@ Diện tích tính ở nơi lộ từ 50% số ảnh, trừ các dòng ghi "tri�
 
 | Mã | Nhánh | Tâm (°B, °Đ) | Bắt đầu lộ | Ổn định hoặc có cây | Nay (ha) | Trạng thái |
 |---|---|---|---|---|---|---|
-| M1 | Cung Hầu, bờ hữu | 9,795; 106,535 | trước 1993 | 1998–2002 | 461 | Cồn tách rời, có cây |
-| M3 | Mũi Tân Phú Đông | 10,214; 106,790 | trước 1993 | 1993–1997 | 213 (lớn nhất 284) | Đã nhập bờ khoảng 2008–2017 |
-| M2 | Giữa cửa Đại | 10,231; 106,674 | 1993–1997 | 1998–2002 | 147 | Cồn tách rời, nhiều ao |
-| M4 | Giữa Cổ Chiên và Cung Hầu | 9,960; 106,385 | trước 1993 | 1993–1997 | 52 | Cồn tách rời, khe hẹp |
-| M5 | Sông Hậu (cặp cồn) | 9,742; 106,077 | trước 1993 | 1993–1997 | 31 | Cồn tách rời, nhiều ao |
-| M6 | Sông Hậu, phía trên | 9,856; 105,989 | trước 1993 | 1993–1997 | 19 | Cồn tách rời, khe rất hẹp |
+| M1 | Cung Hầu, bờ hữu (xã Mỹ Long, Vĩnh Long) | 9,795; 106,535 | trước 1993 | 1998–2002 | 461 | Cồn tách rời, có cây |
+| M3 | Mũi Tân Phú Đông (Đồng Tháp) | 10,214; 106,790 | trước 1993 | 1993–1997 | 213 (lớn nhất 284) | Đã nhập bờ khoảng 2008–2017 |
+| M2 | Giữa cửa Đại (xã Thạnh Trị và Bình Đại, Vĩnh Long) | 10,231; 106,674 | 1993–1997 | 1998–2002 | 147 | Cồn tách rời, nhiều ao |
+| M4 | Giữa Cổ Chiên và Cung Hầu (phường Long Đức, Vĩnh Long) | 9,960; 106,385 | trước 1993 | 1993–1997 | 52 | Cồn tách rời, khe hẹp |
+| M5 | Sông Hậu, cặp cồn (TP. Cần Thơ) | 9,742; 106,077 | trước 1993 | 1993–1997 | 31 | Cồn tách rời, nhiều ao |
+| M6 | Sông Hậu, phía trên (TP. Cần Thơ) | 9,856; 105,989 | trước 1993 | 1993–1997 | 19 | Cồn tách rời, khe rất hẹp |
 | C1 | Ngoài cửa Cung Hầu | 9,705; 106,612 | 1998–2002 | lõi khoảng 5 ha | 39; triều thấp 265 | Bãi trống, đang di động |
 | C2 | Cung Hầu | 9,873; 106,471 | 2008–2012 | có cây trồng từ cuối 2024 | 4; triều thấp 20 | Bãi triều |
 | N2 | Ngoài khơi Thạnh Phú | 9,879; 106,727 | 2018–2022 | chưa | triều thấp 33 | Bãi mới nhú |
@@ -32,6 +32,8 @@ Diện tích tính ở nơi lộ từ 50% số ảnh, trừ các dòng ghi "tri�
 "Trước 1993" nghĩa là đã có bãi thấp trong các ảnh đầu tiên, nên không biết bãi có từ bao giờ. M3 đến M6 là các cồn lớn lên từ bãi có sẵn đó. Mốc của C2 ở đây tính theo giai đoạn 5 năm; từng ảnh riêng lẻ cho thấy vệt lộ từ khoảng 2006.
 
 Cồn 3 và 4 (sông Hàm Luông) không đạt ngưỡng 20% số ảnh nên không có trong bảng.
+
+**M1 và tài liệu đã công bố.** [Lê Thị Hòa Bình và Lê Trung Thành 2014](https://vjol.info.vn/DHTL/article/view/22295) ghi nhận bãi và cù lao mới ở bờ hữu cửa Cung Hầu, thuộc Mỹ Long. M1 cũng ở xã Mỹ Long và khi đó đã rộng hơn 300 ha, nên rất có thể là cù lao bài báo nói tới. Bài không cho tọa độ để xác nhận.
 
 Lớp bản đồ để mở trong QGIS: [con_moi.geojson](con_moi.geojson). Bảng đầy đủ: `tables/con_moi_theo_giai_doan.csv`.
 
@@ -81,5 +83,5 @@ Chỉ vùng cồn 2 giảm rõ. Hai vùng còn lại chưa phân biệt được
 - Mốc thời gian chỉ chính xác đến giai đoạn 5 năm.
 - N1 và N2 mới xuất hiện trong giai đoạn nhiễu nền cao nhất, cần kiểm chứng bằng ảnh phân giải cao hoặc thực địa.
 - Ảnh không cho biết cao độ bãi, loại bùn cát hay nguồn gốc của nó. Muốn kết luận về phù sa cần đo địa hình đáy nhiều năm và lấy mẫu trầm tích.
-- Tên M1–M6, N1, N2 là mã tạm. Cần đối chiếu tên địa phương.
+- M1–M6, N1, N2 là mã tạm. Địa phương của M1–M6 do người khảo sát cung cấp, theo đơn vị hành chính sau sáp nhập 2025; tên riêng của từng cồn chưa có.
 - Ảnh tần suất lộ `vmd_tan_suat_lo.tif` (khoảng 190 MB) vượt giới hạn tệp của GitHub. Chạy `gee/01_tan_suat_lo.js` để tạo lại.

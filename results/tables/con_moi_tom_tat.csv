@@ -1,11 +1,11 @@
-﻿ma,ten,nhanh,nhom,lon,lat,bat_dau_lo,on_dinh_hoac_co_cay,ha_lo_tu_20_hien_nay,ha_lo_tu_50_hien_nay,ha_lo_tu_50_lon_nhat,con_tach_roi
-M1,Cồn ở bờ hữu cửa Cung Hầu,Cung Hầu,"Cồn mới, đã ổn định",106.535,9.795,1988–1992,1998–2002,479.6,461.5,461.5,có
-M2,Cồn giữa cửa Đại,Cửa Đại,"Cồn mới, đã ổn định",106.674,10.231,1993–1997,1998–2002,183.1,146.7,146.7,có
-M3,Bãi ngoài mũi Tân Phú Đông,Cửa Tiểu – cửa Đại,"Cồn mới, đã nhập bờ",106.79,10.214,1988–1992,1993–1997,232.6,212.7,284.0,không
-M4,Cồn giữa Cổ Chiên và Cung Hầu,Cổ Chiên – Cung Hầu,"Cồn mới, đã ổn định",106.385,9.96,1988–1992,1993–1997,55.6,51.8,51.8,có
-M5,Cặp cồn sông Hậu,Sông Hậu,"Cồn mới, đã ổn định",106.077,9.742,1988–1992,1993–1997,40.4,31.2,42.0,có
-M6,Cồn sông Hậu phía trên,Sông Hậu,"Cồn mới, đã ổn định",105.989,9.856,1988–1992,1993–1997,22.0,19.2,21.2,có
-C1,Cồn 1,Ngoài cửa Cung Hầu,Bãi đang lên,106.612,9.705,1998–2002,2018–2022,264.9,39.2,44.3,có
-C2,Cồn 2,Cung Hầu,Bãi đang lên,106.471,9.8725,2008–2012,chưa,19.8,3.9,3.9,có
-N1,Bãi ngoài khơi Ba Lai – Bình Đại,Ngoài cửa Ba Lai,Bãi mới nhú ngoài khơi,106.807,10.078,2023–2026,chưa,22.2,0.0,0.0,không
-N2,Bãi ngoài khơi Thạnh Phú,Ngoài cửa Hàm Luông – Cổ Chiên,Bãi mới nhú ngoài khơi,106.727,9.879,2018–2022,chưa,33.1,0.0,0.0,không
+﻿ma,ten,nhanh,dia_phuong,nhom,lon,lat,bat_dau_lo,on_dinh_hoac_co_cay,ha_lo_tu_20_hien_nay,ha_lo_tu_50_hien_nay,ha_lo_tu_50_lon_nhat,con_tach_roi
+M1,Cồn ở bờ hữu cửa Cung Hầu,Cung Hầu,"xã Mỹ Long, tỉnh Vĩnh Long","Cồn mới, đã ổn định",106.535,9.795,1988–1992,1998–2002,479.6,461.5,461.5,có
+M2,Cồn giữa cửa Đại,Cửa Đại,"xã Thạnh Trị và xã Bình Đại, tỉnh Vĩnh Long","Cồn mới, đã ổn định",106.674,10.231,1993–1997,1998–2002,183.1,146.7,146.7,có
+M3,Bãi ngoài mũi Tân Phú Đông,Cửa Tiểu – cửa Đại,tỉnh Đồng Tháp,"Cồn mới, đã nhập bờ",106.79,10.214,1988–1992,1993–1997,232.6,212.7,284.0,không
+M4,Cồn giữa Cổ Chiên và Cung Hầu,Cổ Chiên – Cung Hầu,"phường Long Đức, tỉnh Vĩnh Long","Cồn mới, đã ổn định",106.385,9.96,1988–1992,1993–1997,55.6,51.8,51.8,có
+M5,Cặp cồn sông Hậu,Sông Hậu,"sông Hậu, TP. Cần Thơ","Cồn mới, đã ổn định",106.077,9.742,1988–1992,1993–1997,40.4,31.2,42.0,có
+M6,Cồn sông Hậu phía trên,Sông Hậu,"sông Hậu, TP. Cần Thơ","Cồn mới, đã ổn định",105.989,9.856,1988–1992,1993–1997,22.0,19.2,21.2,có
+C1,Cồn 1,Ngoài cửa Cung Hầu,,Bãi đang lên,106.612,9.705,1998–2002,2018–2022,264.9,39.2,44.3,có
+C2,Cồn 2,Cung Hầu,,Bãi đang lên,106.471,9.8725,2008–2012,chưa,19.8,3.9,3.9,có
+N1,Bãi ngoài khơi Ba Lai – Bình Đại,Ngoài cửa Ba Lai,,Bãi mới nhú ngoài khơi,106.807,10.078,2023–2026,chưa,22.2,0.0,0.0,không
+N2,Bãi ngoài khơi Thạnh Phú,Ngoài cửa Hàm Luông – Cổ Chiên,,Bãi mới nhú ngoài khơi,106.727,9.879,2018–2022,chưa,33.1,0.0,0.0,không

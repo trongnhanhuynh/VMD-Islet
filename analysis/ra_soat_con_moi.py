@@ -43,6 +43,10 @@ CON = {
     "N1": ("Bãi ngoài khơi Ba Lai – Bình Đại", "Ngoài cửa Ba Lai", 106.807, 10.078, 1.9, "dang_nhu"),
     "N2": ("Bãi ngoài khơi Thạnh Phú", "Ngoài cửa Hàm Luông – Cổ Chiên", 106.727, 9.879, 1.9, "dang_nhu"),
 }
+# địa phương theo đơn vị hành chính sau sáp nhập 2025, do người khảo sát cung cấp
+DIA_PHUONG = {"M1": "xã Mỹ Long, tỉnh Vĩnh Long", "M2": "xã Thạnh Trị và xã Bình Đại, tỉnh Vĩnh Long",
+              "M3": "tỉnh Đồng Tháp", "M4": "phường Long Đức, tỉnh Vĩnh Long",
+              "M5": "sông Hậu, TP. Cần Thơ", "M6": "sông Hậu, TP. Cần Thơ"}
 NHOM = {"on_dinh": ("Cồn mới, đã ổn định", "#1b7837"), "nhap_bo": ("Cồn mới, đã nhập bờ", "#7b3294"),
         "bai": ("Bãi đang lên", "#d95f02"), "dang_nhu": ("Bãi mới nhú ngoài khơi", "#c51b7d")}
 VAO = pyproj.Transformer.from_crs(4326, 32648, always_xy=True)
@@ -207,7 +211,7 @@ def chay(tif, ra, goc_geojson=None):
             z = h[h[cot] >= 2]
             return z.giai_doan.iloc[0] if len(z) else "chưa"
         cuoi = h.iloc[-1]
-        tom.append(dict(ma=ma, ten=ten, nhanh=nhanh, nhom=NHOM[nhom][0], lon=lon, lat=lat,
+        tom.append(dict(ma=ma, ten=ten, nhanh=nhanh, dia_phuong=DIA_PHUONG.get(ma, ""), nhom=NHOM[nhom][0], lon=lon, lat=lat,
                         bat_dau_lo=dau("ha_lo_tu_20"), on_dinh_hoac_co_cay=dau("ha_on_dinh_hoac_co_cay"),
                         ha_lo_tu_20_hien_nay=cuoi.ha_lo_tu_20, ha_lo_tu_50_hien_nay=cuoi.ha_lo_tu_50,
                         ha_lo_tu_50_lon_nhat=h.ha_lo_tu_50.max(),
@@ -217,7 +221,7 @@ def chay(tif, ra, goc_geojson=None):
             m = chan & (e >= muc)
             if m.sum() * HA >= 1:
                 fe.append(dict(type="Feature", geometry=mapping(vien(a, m, w)),
-                               properties=dict(ma=ma, ten=ten, nhom=NHOM[nhom][0], lo_tu_pct=muc,
+                               properties=dict(ma=ma, ten=ten, dia_phuong=DIA_PHUONG.get(ma, ""), nhom=NHOM[nhom][0], lo_tu_pct=muc,
                                                ha=round(float(m.sum() * HA), 1), giai_doan=TEN_GD[2023])))
     pd.DataFrame(bang).to_csv(ra / "con_moi_theo_giai_doan.csv", index=False, encoding="utf-8-sig")
     pd.DataFrame(tom).to_csv(ra / "con_moi_tom_tat.csv", index=False, encoding="utf-8-sig")
