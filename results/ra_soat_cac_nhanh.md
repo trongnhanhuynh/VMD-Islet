@@ -81,7 +81,7 @@ Chỉ vùng cồn 2 giảm rõ. Hai vùng còn lại chưa phân biệt được
 ## Giới hạn
 
 - Mốc thời gian chỉ chính xác đến giai đoạn 5 năm.
-- **Bọt sóng có thể bị nhận nhầm là "lộ".** Người khảo sát xem N1 và N2 trên ảnh phân giải cao (chưa rõ ngày chụp): sóng vỡ thành cung và đổi hướng quanh bãi, tức là đáy nông, nhưng không thấy cát nổi. Tín hiệu "lộ" ở N1, N2 vì vậy có thể là bọt sóng. Mã `gee/06_n1_n2_cat_hay_song.js` dùng để tách hai trường hợp. Giai đoạn đầu của cồn 1 (trước 2013, tín hiệu dưới 50% số ảnh) cũng có thể gồm một phần sóng vỡ trên bãi ngầm.
+- **Bọt sóng có thể bị nhận nhầm là "lộ".** Người khảo sát xem N1 và N2 trên ảnh phân giải cao ESRI World Imagery: sóng vỡ thành cung và đổi hướng quanh bãi, tức là đáy nông, nhưng không thấy cát nổi. Theo siêu dữ liệu của ESRI, ảnh N1 chụp ngày 18/01/2023 và ảnh N2 chụp ngày 28/01/2026. Cả hai đều không gần ngày nước ròng thấp: ngày 17/01/2023 cồn 1 chỉ lộ 4%, còn ngày 26 và 29/01/2026 bãi trống ở cồn 2 chỉ lộ dưới 2 ha. Vì vậy hai ảnh này chưa loại trừ được khả năng cát nổi khi nước ròng thấp. Tín hiệu "lộ" ở N1, N2 vì vậy có thể là bọt sóng. Mã `gee/06_n1_n2_cat_hay_song.js` dùng để tách hai trường hợp. Giai đoạn đầu của cồn 1 (trước 2013, tín hiệu dưới 50% số ảnh) cũng có thể gồm một phần sóng vỡ trên bãi ngầm.
 - Ảnh không cho biết cao độ bãi, loại bùn cát hay nguồn gốc của nó. Muốn kết luận về phù sa cần đo địa hình đáy nhiều năm và lấy mẫu trầm tích.
 - M1–M6, N1, N2 là mã tạm. Địa phương của M1–M6 do người khảo sát cung cấp, theo đơn vị hành chính sau sáp nhập 2025; tên riêng của từng cồn chưa có.
 - Ảnh tần suất lộ `vmd_tan_suat_lo.tif` (khoảng 190 MB) vượt giới hạn tệp của GitHub. Chạy `gee/01_tan_suat_lo.js` để tạo lại.
