@@ -23,6 +23,7 @@ Mở [code.earthengine.google.com](https://code.earthengine.google.com), tạo s
 |---|---|---|---|
 | 1 | `01_tan_suat_lo.js` | Tần suất lộ theo 8 giai đoạn, 1988–2026 | Dòng `ASSET`: thay `ten-project` |
 | 1 | `03_dinh_tuoi_4_con.js` | Diện tích lộ của 4 cồn trên từng ảnh | Không |
+| 1 | `05_con_3_4_dich_cho.js` | So vị trí cồn 3, 4 qua các ngày nước thấp | Không |
 | 2 | `02_phat_hien_con_moi.js` | Rà soát cồn mới ở các nhánh | Dòng `ASSET`, giống file 01 |
 | 2 | `04_do_duc.js` | Độ đục nước mặt quanh 4 cồn | Dòng `ASSET`, giống file 01 |
 

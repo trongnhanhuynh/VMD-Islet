@@ -24,6 +24,12 @@ Mỗi điểm là một ảnh. Đường đậm là tỷ lệ số ảnh trong g
 
 Hai phân tích làm độc lập trên cùng dữ liệu cho kết quả khớp nhau về hiện trạng cả bốn cồn. Mốc 2006 của cồn 2, 3 và 4 còn yếu, vì 2001–2005 có rất ít ảnh chụp lúc nước thấp.
 
+## Cồn 3 và 4 trên ảnh Google
+
+Ảnh Google Satellite mà người khảo sát dùng để nhận ra cồn 3 và 4 có ngày chụp 28/2/2025 theo Google Earth. Đó là một ngày nước thấp. Landsat 9 chụp lúc 10:14 cùng ngày cho thấy lộ 62% cồn 1, 92% cồn 2, 40% cồn 3 và 24% cồn 4.
+
+Sau ngày này cồn 3 gần như không lộ trong ranh giới nữa, kể cả khi cồn 4 lộ 77% (3/3/2026). Tuy vậy, tổng diện tích lộ trong vùng 500 m quanh cồn 3 ngày 10/2/2024 và ngày 3/3/2026 đều là 20,8 ha. Bãi có thể đã dịch chỗ thay vì mất hẳn. Mã `gee/05_con_3_4_dich_cho.js` dùng để kiểm tra điều này.
+
 ## Vì sao phải tách phần có cây ở cồn 2
 
 Tán cây nhô khỏi mặt nước cũng bị phân loại là "lộ", dù nền bên dưới đang ngập. Khi chỉ xét phần không có cây, tỷ lệ ảnh lộ gần như không đổi:
