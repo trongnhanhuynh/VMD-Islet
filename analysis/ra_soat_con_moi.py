@@ -48,7 +48,7 @@ DIA_PHUONG = {"M1": "xã Mỹ Long, tỉnh Vĩnh Long", "M2": "xã Thạnh Trị
               "M3": "tỉnh Đồng Tháp", "M4": "phường Long Đức, tỉnh Vĩnh Long",
               "M5": "sông Hậu, TP. Cần Thơ", "M6": "sông Hậu, TP. Cần Thơ"}
 NHOM = {"on_dinh": ("Cồn mới, đã ổn định", "#1b7837"), "nhap_bo": ("Cồn mới, đã nhập bờ", "#7b3294"),
-        "bai": ("Bãi đang lên", "#d95f02"), "dang_nhu": ("Bãi mới nhú ngoài khơi", "#c51b7d")}
+        "bai": ("Bãi đang lên", "#d95f02"), "dang_nhu": ("Bãi ngầm nông ngoài khơi (chưa rõ đã nổi)", "#c51b7d")}
 VAO = pyproj.Transformer.from_crs(4326, 32648, always_xy=True)
 RA = pyproj.Transformer.from_crs(32648, 4326, always_xy=True)
 
