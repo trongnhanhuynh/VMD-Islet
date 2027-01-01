@@ -5,7 +5,7 @@ Cập nhật 01/01/2027. Nguồn: 2.901 cảnh Landsat, 1988–2026, gộp thàn
 ## Kết luận
 
 - **Có, hiện tượng này xảy ra ở nhiều nhánh**, từ cửa Tiểu – cửa Đại đến sông Hậu, và đã diễn ra từ cuối thập niên 1980.
-- **Cồn mới lớn nhất nằm ở bờ hữu cửa Cung Hầu (M1)**: từ vài ha lên 461 ha, đã có cây.
+- **Cồn mới lớn nhất nằm ở bờ hữu cửa Cung Hầu (M1)**: từ vài ha lên 462 ha, đã có cây.
 - **Cồn 1 không mọc lên tại chỗ.** Bãi này xuất hiện mờ ở phía đông bắc từ cuối thập niên 1990 rồi tâm bãi dịch khoảng 2,7 km về phía tây nam.
 - **Có hai bãi mới ngoài khơi** (N1, N2), nhiều khả năng là cát nổi nhưng chỉ lộ khi nước rất thấp. Chúng lớn dần từ khoảng 2019, chưa phải cồn ổn định.
 - **Nước quanh các cồn không đục lên** từ 1987 đến nay. Cùng với việc phù sa từ thượng nguồn giảm, điều này nghiêng về khả năng bùn cát được phân bố lại hơn là có thêm phù sa. Đây vẫn là suy luận.
@@ -18,7 +18,7 @@ Diện tích tính ở nơi lộ từ 50% số ảnh, trừ các dòng ghi "tri�
 
 | Mã | Nhánh | Tâm (°B, °Đ) | Bắt đầu lộ | Ổn định hoặc có cây | Nay (ha) | Trạng thái |
 |---|---|---|---|---|---|---|
-| M1 | Cung Hầu, bờ hữu (xã Mỹ Long, Vĩnh Long) | 9,795; 106,535 | trước 1993 | 1998–2002 | 461 | Cồn tách rời, có cây |
+| M1 | Cung Hầu, bờ hữu (xã Mỹ Long, Vĩnh Long) | 9,795; 106,535 | trước 1993 | 1998–2002 | 462 | Cồn tách rời, có cây |
 | M3 | Mũi Tân Phú Đông (Đồng Tháp) | 10,214; 106,790 | trước 1993 | 1993–1997 | 213 (lớn nhất 284) | Đã nhập bờ khoảng 2008–2017 |
 | M2 | Giữa cửa Đại (xã Thạnh Trị và Bình Đại, Vĩnh Long) | 10,231; 106,674 | 1993–1997 | 1998–2002 | 147 | Cồn tách rời, nhiều ao |
 | M4 | Giữa Cổ Chiên và Cung Hầu (phường Long Đức, Vĩnh Long) | 9,960; 106,385 | trước 1993 | 1993–1997 | 52 | Cồn tách rời, khe hẹp |
