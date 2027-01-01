@@ -7,7 +7,7 @@ Cập nhật 01/01/2027. Nguồn: 2.901 cảnh Landsat, 1988–2026, gộp thàn
 - **Có, hiện tượng này xảy ra ở nhiều nhánh**, từ cửa Tiểu – cửa Đại đến sông Hậu, và đã diễn ra từ cuối thập niên 1980.
 - **Cồn mới lớn nhất nằm ở bờ hữu cửa Cung Hầu (M1)**: từ vài ha lên 461 ha, đã có cây.
 - **Cồn 1 không mọc lên tại chỗ.** Bãi này xuất hiện mờ ở phía đông bắc từ cuối thập niên 1990 rồi tâm bãi dịch khoảng 2,7 km về phía tây nam.
-- **Có hai bãi ngầm nông ngoài khơi** (N1, N2). Ảnh phân giải cao thấy sóng vỡ quanh bãi nhưng chưa thấy cát nổi, nên chưa tính là cồn mới.
+- **Có hai bãi mới ngoài khơi** (N1, N2), nhiều khả năng là cát nổi nhưng chỉ lộ khi nước rất thấp. Chúng lớn dần từ khoảng 2019, chưa phải cồn ổn định.
 - **Nước quanh các cồn không đục lên** từ 1987 đến nay. Cùng với việc phù sa từ thượng nguồn giảm, điều này nghiêng về khả năng bùn cát được phân bố lại hơn là có thêm phù sa. Đây vẫn là suy luận.
 
 ![Vị trí các cồn mới](figures/ban_do_con_moi.png)
@@ -26,8 +26,8 @@ Diện tích tính ở nơi lộ từ 50% số ảnh, trừ các dòng ghi "tri�
 | M6 | Sông Hậu, phía trên (TP. Cần Thơ) | 9,856; 105,989 | trước 1993 | 1993–1997 | 19 | Cồn tách rời, khe rất hẹp |
 | C1 | Ngoài cửa Cung Hầu | 9,705; 106,612 | 1998–2002 | lõi khoảng 5 ha | 39; triều thấp 265 | Bãi trống, đang di động |
 | C2 | Cung Hầu | 9,873; 106,471 | 2008–2012 | có cây trồng từ cuối 2024 | 4; triều thấp 20 | Bãi triều |
-| N2 | Ngoài khơi Thạnh Phú | 9,879; 106,727 | có tín hiệu từ 2018–2022 | chưa | tín hiệu 33 | Bãi ngầm nông, chưa rõ đã nổi |
-| N1 | Ngoài khơi Ba Lai – Bình Đại | 10,078; 106,807 | có tín hiệu từ 2023–2026 | chưa | tín hiệu 22 | Bãi ngầm nông, chưa rõ đã nổi |
+| N2 | Ngoài khơi Thạnh Phú | 9,879; 106,727 | khoảng 2018–2019 | chưa | khoảng 40 khi nước thấp | Bãi chỉ lộ khi nước rất thấp |
+| N1 | Ngoài khơi Ba Lai – Bình Đại | 10,078; 106,807 | khoảng 2019–2020 | chưa | khoảng 38 khi nước thấp | Bãi chỉ lộ khi nước rất thấp |
 
 "Trước 1993" nghĩa là đã có bãi thấp trong các ảnh đầu tiên, nên không biết bãi có từ bao giờ. M3 đến M6 là các cồn lớn lên từ bãi có sẵn đó. Mốc của C2 ở đây tính theo giai đoạn 5 năm; từng ảnh riêng lẻ cho thấy vệt lộ từ khoảng 2006.
 
@@ -41,7 +41,7 @@ Lớp bản đồ để mở trong QGIS: [con_moi.geojson](con_moi.geojson). B�
 
 ![Quá trình hình thành](figures/qua_trinh_hinh_thanh.png)
 
-Ba cồn ở vùng cửa cho thấy cùng một trình tự: vệt nhỏ lộ khi triều thấp, lớn thành bãi hình cung, rồi có cây. M3 đi đến bước cuối là nhập vào bờ. Cồn 1 đang ở bước bãi hình cung, còn N1 và N2 có thể ở trước cả bước đầu. Không có gì bảo đảm chúng sẽ đi hết trình tự này: một số bãi đã biến mất, ví dụ hai bãi khoảng 25–34 ha gần M1 (9,821; 106,539 và 9,832; 106,557) còn lại 1–2 ha.
+Ba cồn ở vùng cửa cho thấy cùng một trình tự: vệt nhỏ lộ khi triều thấp, lớn thành bãi hình cung, rồi có cây. M3 đi đến bước cuối là nhập vào bờ. Cồn 1 đang ở bước bãi hình cung, còn N1 và N2 ở bước đầu. Không có gì bảo đảm chúng sẽ đi hết trình tự này: một số bãi đã biến mất, ví dụ hai bãi khoảng 25–34 ha gần M1 (9,821; 106,539 và 9,832; 106,557) còn lại 1–2 ha.
 
 ### Cồn 1 di chuyển
 
@@ -59,6 +59,31 @@ Vì vậy mốc "2014" và "2019" trong [kết quả bốn cồn](ket_qua_4_con.
 ### Cồn 3 dịch về phía tây
 
 Từ 12/2020 đến 3/2026, tâm bãi cồn 3 dịch khoảng 360 m về phía tây. Ngày 3/3/2026 bãi vẫn rộng khoảng 7 ha nhưng gần như nằm ngoài ranh giới đã vẽ. Kết quả dựa trên năm ngày nước thấp; ảnh 25/12/2026 cho vị trí khác một chút và có thể còn sót mây.
+
+### N1 và N2: cát nổi hay bọt sóng?
+
+Ảnh ESRI World Imagery cho thấy sóng vỡ thành cung quanh hai bãi, tức là đáy nông, nhưng không thấy cát. Theo siêu dữ liệu của ESRI, ảnh N1 chụp ngày 18/01/2023, ảnh N2 chụp ngày 28/01/2026, đều không phải ngày nước thấp. Ngày 17/01/2023, Sentinel-2 cũng không thấy gì ở cả hai bãi.
+
+Bọt sóng có thể bị nhận nhầm là "lộ", nên phần lộ được lọc thêm: sáng ở hồng ngoại sóng ngắn và liền mảng. Mức nước cùng ngày lấy theo phần không có cây của cồn 2. Ảnh từ 2019:
+
+| Mức nước | N1: có mảng cát liền từ 1 ha | N2: có mảng cát liền từ 1 ha |
+|---|---|---|
+| Cao (cồn 2 ngập) | 13% trong 89 ảnh | 6% trong 94 ảnh |
+| Giữa | 42% trong 31 ảnh | 24% trong 29 ảnh |
+| Thấp (cồn 2 lộ trên 50%) | 61% trong 33 ảnh | 75% trong 32 ảnh |
+
+Mảng sáng hiện theo nước ròng, liền khối và có độ sáng giống cát ở cồn 1, nên nhiều khả năng là cát nổi. Sóng cũng vỡ mạnh hơn khi nước thấp, nên cần xem trực tiếp một ảnh ngày nước thấp để khẳng định. Ngày 22/12/2025 là ngày tốt: Sentinel-2 ghi nhận 45 ha ở N1 và 56 ha ở N2.
+
+Diện tích cát vào ngày nước thấp, trung vị từ Sentinel-2 (4–8 ảnh mỗi ô):
+
+| Giai đoạn | N1 (ha) | N2 (ha) |
+|---|---|---|
+| 2019–2020 | 8,5 | 19,1 |
+| 2021–2022 | 4,4 | 25,4 |
+| 2023–2024 | 27,7 | 28,9 |
+| 2025–2026 | 38,2 | 40,3 |
+
+Trước 2017, các ảnh Landsat ngày nước thấp gần như không thấy gì ở hai chỗ này, nhưng chỉ có 2–3 ảnh mỗi bãi.
 
 ## Độ đục nước mặt
 
@@ -81,7 +106,7 @@ Chỉ vùng cồn 2 giảm rõ. Hai vùng còn lại chưa phân biệt được
 ## Giới hạn
 
 - Mốc thời gian chỉ chính xác đến giai đoạn 5 năm.
-- **Bọt sóng có thể bị nhận nhầm là "lộ".** Người khảo sát xem N1 và N2 trên ảnh phân giải cao ESRI World Imagery: sóng vỡ thành cung và đổi hướng quanh bãi, tức là đáy nông, nhưng không thấy cát nổi. Theo siêu dữ liệu của ESRI, ảnh N1 chụp ngày 18/01/2023 và ảnh N2 chụp ngày 28/01/2026. Cả hai đều không gần ngày nước ròng thấp: ngày 17/01/2023 cồn 1 chỉ lộ 4%, còn ngày 26 và 29/01/2026 bãi trống ở cồn 2 chỉ lộ dưới 2 ha. Vì vậy hai ảnh này chưa loại trừ được khả năng cát nổi khi nước ròng thấp. Tín hiệu "lộ" ở N1, N2 vì vậy có thể là bọt sóng. Mã `gee/06_n1_n2_cat_hay_song.js` dùng để tách hai trường hợp. Giai đoạn đầu của cồn 1 (trước 2013, tín hiệu dưới 50% số ảnh) cũng có thể gồm một phần sóng vỡ trên bãi ngầm.
+- Bọt sóng trên bãi ngầm có thể bị nhận nhầm là "lộ". Giai đoạn đầu của cồn 1 (trước 2013, tín hiệu dưới 50% số ảnh) có thể gồm một phần sóng vỡ.
 - Ảnh không cho biết cao độ bãi, loại bùn cát hay nguồn gốc của nó. Muốn kết luận về phù sa cần đo địa hình đáy nhiều năm và lấy mẫu trầm tích.
 - M1–M6, N1, N2 là mã tạm. Địa phương của M1–M6 do người khảo sát cung cấp, theo đơn vị hành chính sau sáp nhập 2025; tên riêng của từng cồn chưa có.
 - Ảnh tần suất lộ `vmd_tan_suat_lo.tif` (khoảng 190 MB) vượt giới hạn tệp của GitHub. Chạy `gee/01_tan_suat_lo.js` để tạo lại.
