@@ -31,6 +31,7 @@ Mở [code.earthengine.google.com](https://code.earthengine.google.com), tạo s
 | 1 | `03_dinh_tuoi_4_con.js` | Diện tích lộ của 4 cồn trên từng ảnh | Không |
 | 1 | `05_con_3_4_dich_cho.js` | So vị trí cồn 3, 4 qua các ngày nước thấp | Không |
 | 1 | `06_n1_n2_cat_hay_song.js` | N1, N2 là cát nổi hay bọt sóng | Không |
+| 1 | `07_bai_dich_theo_mua.js` | Vị trí bãi trên từng ảnh và gió theo tháng | Không |
 | 2 | `02_phat_hien_con_moi.js` | Rà soát cồn mới ở các nhánh | Dòng `ASSET`, giống file 01 |
 | 2 | `04_do_duc.js` | Độ đục nước mặt quanh 4 cồn | Dòng `ASSET`, giống file 01 |
 
