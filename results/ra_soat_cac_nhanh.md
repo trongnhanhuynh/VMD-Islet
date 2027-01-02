@@ -8,7 +8,7 @@ Cập nhật 01/01/2027. Nguồn: 2.901 cảnh Landsat, 1988–2026, gộp thàn
 - **Cồn mới lớn nhất nằm ở bờ hữu cửa Cung Hầu (M1)**: từ vài ha lên 462 ha, đã có cây.
 - **Cồn 1 không mọc lên tại chỗ.** Bãi này xuất hiện mờ ở phía đông bắc từ cuối thập niên 1990 rồi tâm bãi dịch khoảng 2,7 km về phía tây nam.
 - **Có hai bãi mới ngoài khơi** (N1, N2), nhiều khả năng là cát nổi nhưng chỉ lộ khi nước rất thấp. Chúng lớn dần từ khoảng 2019, chưa phải cồn ổn định.
-- **Nước quanh các cồn không đục lên** từ 1987 đến nay. Cùng với việc phù sa từ thượng nguồn giảm, điều này nghiêng về khả năng bùn cát được phân bố lại hơn là có thêm phù sa. Đây vẫn là suy luận.
+- **Nước quanh các cồn không đục lên** từ 1987 đến nay. Phù sa từ thượng nguồn cũng giảm, nên khó giải thích cồn mới bằng "phù sa nhiều hơn". Xem [co_che.md](co_che.md) về vai trò của sóng gió đông bắc.
 
 ![Vị trí các cồn mới](figures/ban_do_con_moi.png)
 
@@ -109,4 +109,4 @@ Chỉ vùng cồn 2 giảm rõ. Hai vùng còn lại chưa phân biệt được
 - Bọt sóng trên bãi ngầm có thể bị nhận nhầm là "lộ". Giai đoạn đầu của cồn 1 (trước 2013, tín hiệu dưới 50% số ảnh) có thể gồm một phần sóng vỡ.
 - Ảnh không cho biết cao độ bãi, loại bùn cát hay nguồn gốc của nó. Muốn kết luận về phù sa cần đo địa hình đáy nhiều năm và lấy mẫu trầm tích.
 - M1–M6, N1, N2 là mã tạm. Địa phương của M1–M6 do người khảo sát cung cấp, theo đơn vị hành chính sau sáp nhập 2025; tên riêng của từng cồn chưa có.
-- Ảnh tần suất lộ `vmd_tan_suat_lo.tif` (khoảng 190 MB) vượt giới hạn tệp của GitHub. Chạy `gee/01_tan_suat_lo.js` để tạo lại.
+- Ảnh tần suất lộ được chia theo giai đoạn trong `data/gee/tan_suat_lo/` vì file gốc 197 MB vượt giới hạn tệp của GitHub. Dữ liệu giống hệt bản gốc.

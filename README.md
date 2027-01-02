@@ -2,10 +2,11 @@
 
 Các cồn mới ở hạ lưu sông Mekong (Việt Nam) xuất hiện từ khi nào, có liên quan gì đến phù sa, và những nhánh sông khác có hiện tượng này không?
 
-**Trạng thái (01/01/2027):** đã có kết quả sơ bộ.
+**Trạng thái (02/01/2027):** đã có kết quả sơ bộ.
 
 - [Bốn cồn ban đầu](results/ket_qua_4_con.md): có từ khi nào, hiện trạng
 - [Các nhánh sông khác](results/ra_soat_cac_nhanh.md): danh sách cồn mới, bản đồ, độ đục
+- [Cơ chế hình thành và dịch chuyển](results/co_che.md): mùa gió, xói bồi, độ đục theo mùa
 - [Tài liệu về phù sa và công trình](results/tai_lieu_phu_sa.md)
 
 ![Vị trí các cồn mới](results/figures/ban_do_con_moi.png)
@@ -48,6 +49,12 @@ Kết quả nằm trong thư mục `VMD_Islet` trên Google Drive. Đưa các fi
 - **Ứng viên cồn mới:** vùng từng thuộc lòng sông hoặc biển ở đầu chuỗi ảnh, nay lộ từ 50% số ảnh, rộng từ 2 ha. Bãi triều mới (20–50%) được xuất riêng.
 
 Các ngưỡng trên do nhóm phân tích chọn và cần thử độ nhạy trước khi kết luận.
+
+## Dữ liệu trong `data/gee/`
+
+- `tan_suat_lo/`: ảnh tần suất lộ, mỗi giai đoạn một file GeoTIFF với ba kênh: % số ảnh lộ, % số ảnh có cây, số ảnh quang mây (255 là không có dữ liệu)
+- `vmd_07_vien_bai.zip`: viền bãi trên từng ảnh. QGIS mở trực tiếp được file nén này
+- Các file còn lại mang số của mã GEE đã tạo ra chúng
 
 ## Giới hạn
 

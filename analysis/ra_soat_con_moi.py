@@ -1,6 +1,7 @@
 """Đo lịch sử các cồn mới ở hạ lưu sông Mekong từ ảnh tần suất lộ (gee/01_tan_suat_lo.js).
 
-Chạy:  python analysis/ra_soat_con_moi.py <vmd_tan_suat_lo.tif> <thư mục ghi>
+Chạy:  python analysis/ra_soat_con_moi.py data/gee/tan_suat_lo <thư mục ghi>
+       (nhận thư mục ảnh đã chia theo giai đoạn, hoặc một file vmd_tan_suat_lo.tif)
 Cần:   numpy, pandas, scipy, rasterio, pyproj, shapely, matplotlib
 Ghi:   con_moi_theo_giai_doan.csv, con_moi_tom_tat.csv, con_moi.geojson,
        ban_do_con_moi.png, qua_trinh_hinh_thanh.png
@@ -55,8 +56,10 @@ RA = pyproj.Transformer.from_crs(32648, 4326, always_xy=True)
 
 class Anh:
     def __init__(self, tif):
-        self.r = rasterio.open(tif)
-        self.b = {n: i + 1 for i, n in enumerate(self.r.descriptions)}
+        f = sorted(Path(tif).glob("tan_suat_lo_*.tif")) if Path(tif).is_dir() else [tif]
+        mo = [rasterio.open(q) for q in f]
+        self.r = mo[0]                       # mọi file cùng lưới, dùng chung tọa độ
+        self.b = {n: (r, i + 1) for r in mo for i, n in enumerate(r.descriptions)}
 
     def cua_so(self, lon, lat, km):
         x, y = VAO.transform(lon, lat)
@@ -65,7 +68,8 @@ class Anh:
         return Window(c - n, h - n, 2 * n, 2 * n)
 
     def doc(self, kenh, w):
-        a = self.r.read(self.b[kenh], window=w, boundless=True, fill_value=255).astype("f4")
+        r, i = self.b[kenh]
+        a = r.read(i, window=w, boundless=True, fill_value=255).astype("f4")
         a[a == 255] = np.nan
         return a
 
@@ -169,7 +173,7 @@ def ve_qua_trinh(a, ra, goc):
 
 def ve_ban_do(a):
     w = Window(0, 0, a.r.width, a.r.height)
-    lo, n = a.doc("lo_2023", w), a.r.read(a.b["n_2023"])
+    lo, n = a.doc("lo_2023", w), a.b["n_2023"][0].read(a.b["n_2023"][1])
     k = np.where(n < 5, np.nan, np.where(lo >= 50, 1, 0))[::3, ::3]
     fig, x = plt.subplots(figsize=(7.4, 7.6), layout="constrained")
     t = a.r.transform

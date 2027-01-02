@@ -7,7 +7,7 @@ Cập nhật 01/01/2027. Rà soát các nhánh sông khác và độ đục nư�
 - **Cồn 1** là bãi lớn đang di động. Nó xuất hiện ở phía đông bắc từ cuối thập niên 1990, dịch vào ranh giới đã vẽ từ khoảng 2014, lộ rộng từ 2019 và vẫn đang mở rộng. Chưa có cây.
 - **Cồn 2** là bãi có từ khoảng 2006, được trồng cây từ cuối 2024. Ảnh chưa cho thấy nền bãi cao thêm.
 - **Cồn 3 và 4** là bãi chỉ lộ khi nước rất thấp, chưa phải cồn nổi ổn định. Cồn 3 đã dịch về phía tây, nên gần như không còn lộ trong ranh giới từ sau tháng 2/2025.
-- **Phù sa:** tổng lượng phù sa về đồng bằng đã giảm mạnh, nên khó giải thích cồn mới bằng "phù sa nhiều hơn". Bùn cát phân bố lại tại chỗ là giả thuyết hợp lý hơn, chưa được chứng minh.
+- **Phù sa:** tổng lượng phù sa về đồng bằng đã giảm mạnh, nên khó giải thích cồn mới bằng "phù sa nhiều hơn". Với cồn 1, bãi dịch chuyển gần như chỉ trong mùa gió đông bắc, xem [co_che.md](co_che.md).
 
 ![Lịch sử lộ của bốn cồn](figures/lich_su_lo_4_con.png)
 

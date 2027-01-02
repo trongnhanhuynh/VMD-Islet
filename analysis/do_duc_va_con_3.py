@@ -2,7 +2,7 @@
 
 Chạy:  python analysis/do_duc_va_con_3.py
 Cần:   numpy, pandas, statsmodels, shapely, pyproj
-Ghi:   results/tables/xu_huong_do_duc.csv, results/tables/con_3_dich_cho.csv
+Ghi:   results/tables/xu_huong_do_duc.csv, results/tables/do_duc_theo_mua.csv, results/tables/con_3_dich_cho.csv
 """
 import json
 from pathlib import Path
@@ -20,7 +20,7 @@ VAO, RA = GOC / "data/gee", GOC / "results/tables"
 SONG = {"M2": 1.9322736, "O1": .9295357, "K1": 1.0027379, "K2": 2.0054758}
 
 
-def do_duc():
+def doc_do_duc():
     t = pd.read_csv(VAO / "vmd_04_do_duc_tung_anh.csv")
     t["t"] = pd.to_datetime(t.thoi_gian_utc)
     t["ngay"] = t.t.dt.date.astype(str)
@@ -32,6 +32,11 @@ def do_duc():
     for n, f in SONG.items():
         t["c" + n], t["s" + n] = np.cos(2 * np.pi * f * d), np.sin(2 * np.pi * f * d)
     t["lg"] = np.log(t.do_median)
+    return t
+
+
+def do_duc():
+    t = doc_do_duc()
     trieu = "+".join(["c" + n + "+s" + n for n in SONG])
     r = []
     for i, x in t.groupby("id"):
@@ -39,6 +44,22 @@ def do_duc():
         a, b = m.conf_int().loc["nam"]
         p = [round(100 * (np.exp(10 * v) - 1), 1) for v in (m.params.nam, a, b)]
         r.append(dict(vung=i, so_anh=len(x), thay_doi_pct_moi_thap_ky=p[0], ci95_duoi=p[1], ci95_tren=p[2]))
+    return pd.DataFrame(r)
+
+
+def do_duc_mua():
+    """Mùa gió đông bắc (tháng 12-3) so với mùa lũ (tháng 8-10), mỗi vệ tinh so với trung vị của chính nó."""
+    t = doc_do_duc()
+    t["r"] = t.lg - t.groupby(["id", "ve_tinh"]).lg.transform("median")
+    t["gio"] = t.t.dt.month.isin([12, 1, 2, 3]).astype(int)
+    t = t[(t.gio == 1) | t.t.dt.month.isin([8, 9, 10])]
+    r = []
+    for i, x in t.groupby("id"):
+        m = smf.ols("r~gio+cM2+sM2+cO1+sO1", x).fit(cov_type="cluster", cov_kwds={"groups": x.t.dt.year})
+        a, b = m.conf_int().loc["gio"]
+        p = [round(100 * (np.exp(v) - 1)) for v in (m.params.gio, a, b)]
+        r.append(dict(vung=i, anh_mua_gio=int(x.gio.sum()), anh_mua_lu=int((1 - x.gio).sum()),
+                      mua_gio_so_voi_mua_lu_pct=p[0], ci95_duoi=p[1], ci95_tren=p[2]))
     return pd.DataFrame(r)
 
 
@@ -65,6 +86,6 @@ def con_3():
 
 
 if __name__ == "__main__":
-    for ten, b in [("xu_huong_do_duc", do_duc()), ("con_3_dich_cho", con_3())]:
+    for ten, b in [("xu_huong_do_duc", do_duc()), ("do_duc_theo_mua", do_duc_mua()), ("con_3_dich_cho", con_3())]:
         b.to_csv(RA / f"{ten}.csv", index=False, encoding="utf-8-sig")
         print(b.to_string(index=False), "\n")
